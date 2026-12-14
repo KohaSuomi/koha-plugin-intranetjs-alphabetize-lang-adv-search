@@ -31,15 +31,15 @@ sub get_localized_metadata {
     my ($name, $description);
 
     if ($lang eq 'sv-SE') {
-        $name = "IntranetUserJS: Alfabetisera/prioritera avancerade sökspråk";
-        $description = "Alfabetiserar och prioriterar språkval i avancerad sökning. Konfigurerabart. (Lokala databaser, Täti)";
+        $name = "IntranetUserJS: Alfabetisera och prioritera språkval i avancerad sökning";
+        $description = "Alfabetiserar och prioriterar språkval i avancerad sökning. Finska, svenska och engelska flyttas först i listan. Även samiska kan prioriteras först i listan. Konfigurerbart. (Lokala databaser, Täti)";
     
     } elsif ($lang eq 'fi-FI' ) {
-        $name = "IntranetUserJS: Aakkostaa/priorisoi tarkassa haussa";
-        $description = "Aakkostaa ja priorisoi kielivalikot tarkassa haussa. Konfiguroitavissa. (Paikalliskannat, Täti)";
+        $name = "IntranetUserJS: Aakkosta ja priorisoi tarkassa haussa kielivalikon sisältö";
+        $description = "Aakkostaa ja priorisoi kielivalikon sisällön tarkassa haussa. Listan alkuun siirretään suomi, ruotsi ja englanti. Lisäksi voi valita priorisoidaanko saamen kielet valikon alkuun. Konfiguroitavissa. (Paikalliskannat, Täti)";
     } else {
-        $name = "IntranetUserJS: Alphabetize/prioritize advanced search languages";
-        $description = "Alphabetizes and prioritizes language options in advanced search. Configurable. (Local databases, Täti)";
+        $name = "IntranetUserJS: Alphabetize and prioritize advanced search languages dropdown menu";
+        $description = "Alphabetizes and prioritizes the content of the language menu in Advance search. Finnish, Swedish and English are moved to the top of the list. You can also choose whether to prioritize Sámi languages ​​at the top of the menu. Configurable. (Local databases, Täti)";
     }
     return ($name, $description);
 }
